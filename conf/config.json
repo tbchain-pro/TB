@@ -11,7 +11,7 @@
 "RpcPassword":"xxx",
 "miner":true,
 "NetType":"not release",
-"AddrPre":"TB",
+"AddrPre":"TEST",
 "end":0,
 "RpcPort": 8888
 }
